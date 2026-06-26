@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Osmin Denture Clinic - Premier dental services in North York including dental implants, extractions, and emergency care">
+    <title>Osmin Denture Clinic | Dental Implants & Emergency Dentist in North York</title>
+    <style>
+        :root {
+            --primary: #03a9f4;  /* Light blue */
+            --secondary: #fed94c; /* Yellow */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(3,169,244,0.8), rgba(3,169,244,0.8)), url('https://www.osmindenture.com/wp-content/uploads/2025/02/dental-crown-cost-without-insurance-1200x565.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-dark);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #f5ce3a;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(254,217,76,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Osmin <span>Denture</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Quality Dental Care in North York</h2>
+            <p>Comprehensive dental services including implants, extractions, and emergency care with a personal touch</p>
+            <a href="tel:+14168585858" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Emergency Dentist Toronto – Complete Guide to Urgent Dental Care, Treatments, and Immediate Pain Relief Solutions</h1>
+
+<p>
+When sudden tooth pain, dental injury, or unexpected oral infections occur, many people immediately search for an <a href="https://www.osmindenture.com/emergency-dentist-toronto" target="_blank">emergency dentist toronto</a>. Dental emergencies can be extremely painful and stressful, often requiring immediate professional attention to prevent complications such as infection, tooth loss, or worsening pain. In a busy city like Toronto, having access to reliable emergency dental services ensures patients receive fast, effective, and professional care when they need it most.
+</p>
+        <img src="https://www.osmindenture.com/wp-content/uploads/2025/02/dental-crown-cost-without-insurance-1200x565.jpg" alt="Dental clinic" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+<p>
+Emergency dentistry focuses on diagnosing and treating urgent oral health issues quickly. Whether it is a broken tooth, severe toothache, swelling, or accidental trauma, emergency dental clinics in Toronto are equipped to provide immediate relief and long-term solutions.
+</p>
+
+<h2>What Is an Emergency Dentist?</h2>
+
+<p>
+An emergency dentist is a dental professional trained to handle urgent oral health problems that require immediate attention. Unlike routine dental care, emergency dentistry focuses on pain relief, infection control, and stabilization of dental conditions.
+</p>
+
+<p>
+These services are designed to address unexpected dental issues that cannot wait for a regular appointment. Emergency dentists often provide same-day treatment to ensure patients avoid further complications.
+</p>
+
+<p>
+They are equipped with advanced tools and techniques to diagnose and treat a wide range of dental emergencies efficiently.
+</p>
+
+<h2>Common Dental Emergencies in Toronto</h2>
+
+<h3>Severe Tooth Pain</h3>
+<p>
+One of the most common reasons people seek emergency dental care is severe tooth pain. This can be caused by cavities, infections, or nerve damage and often requires immediate treatment.
+</p>
+
+<h3>Broken or Chipped Teeth</h3>
+<p>
+Accidents, sports injuries, or biting hard objects can lead to broken or chipped teeth. Emergency dentists repair the damage and restore tooth structure to prevent further issues.
+</p>
+
+<h3>Knocked-Out Tooth</h3>
+<p>
+A knocked-out tooth is a critical dental emergency. Immediate care increases the chances of saving the tooth if it is treated quickly.
+</p>
+
+<h3>Dental Abscess</h3>
+<p>
+A dental abscess is a painful infection that can spread to other parts of the body if not treated promptly. Emergency dentists provide drainage and antibiotic treatment.
+</p>
+
+<h3>Lost Fillings or Crowns</h3>
+<p>
+When dental restorations fall out, the exposed tooth becomes sensitive and vulnerable. Emergency care helps restore protection and function.
+</p>
+
+<h3>Swelling and Gum Infections</h3>
+<p>
+Swelling in the gums, jaw, or face often indicates infection and requires urgent dental attention.
+</p>
+
+<h2>Why Emergency Dental Care Is Important</h2>
+
+<p>
+Emergency dental care is essential because it prevents minor dental problems from becoming serious health issues. Delaying treatment can lead to increased pain, infection spread, and permanent tooth damage.
+</p>
+
+<p>
+Quick intervention helps reduce discomfort and increases the likelihood of saving natural teeth.
+</p>
+
+<p>
+It also prevents complications that may require more complex and expensive treatments later.
+</p>
+
+<h2>What Happens During an Emergency Dental Visit</h2>
+
+<p>
+During an emergency dental visit, the dentist first evaluates the patient’s condition through examination and diagnostic imaging.
+</p>
+
+<p>
+The immediate goal is to relieve pain and stabilize the issue. This may include medication, temporary fillings, or urgent procedures.
+</p>
+
+<p>
+Once the emergency is controlled, the dentist develops a long-term treatment plan to fully restore oral health.
+</p>
+
+<p>
+Patients are also given aftercare instructions to support healing and prevent recurrence.
+</p>
+
+<h2>Treatment Options for Dental Emergencies</h2>
+
+<h3>Pain Relief Treatments</h3>
+<p>
+Pain management is the first priority in emergency dentistry. Dentists may use anesthesia, medication, or temporary solutions to reduce discomfort.
+</p>
+
+<h3>Tooth Restoration</h3>
+<p>
+Broken or damaged teeth can be repaired using bonding, fillings, crowns, or veneers depending on severity.
+</p>
+
+<h3>Root Canal Therapy</h3>
+<p>
+Root canal treatment is used to treat infected or severely decayed teeth by removing infected tissue and sealing the tooth.
+</p>
+
+<h3>Tooth Extraction</h3>
+<p>
+If a tooth is too damaged to save, extraction may be necessary to prevent further complications.
+</p>
+
+<h3>Infection Treatment</h3>
+<p>
+Antibiotics and drainage procedures are used to treat abscesses and control bacterial infections.
+</p>
+
+<h2>How to Handle a Dental Emergency at Home</h2>
+
+<p>
+Before reaching an emergency dentist, there are temporary steps that can help manage pain and prevent further damage.
+</p>
+
+<p>
+For toothaches, rinsing with warm salt water can help reduce inflammation. Over-the-counter pain relief may also provide temporary comfort.
+</p>
+
+<p>
+For a knocked-out tooth, keeping it moist in milk or saliva increases the chances of successful reattachment.
+</p>
+
+<p>
+Applying a cold compress can help reduce swelling and ease pain caused by trauma.
+</p>
+
+<h2>When Should You Visit an Emergency Dentist in Toronto?</h2>
+
+<p>
+You should seek emergency dental care if you experience severe or persistent tooth pain, swelling in the face or gums, or visible dental damage.
+</p>
+
+<p>
+Signs of infection such as fever, pus, or increasing pain should also be treated as emergencies.
+</p>
+
+<p>
+Any trauma to the mouth or teeth should be evaluated immediately to prevent long-term complications.
+</p>
+
+<h2>Benefits of Emergency Dental Services in Toronto</h2>
+
+<p>
+One of the key benefits of emergency dental care is immediate pain relief. Patients receive fast treatment to manage discomfort and stabilize their condition.
+</p>
+
+<p>
+Another benefit is prevention of serious complications such as infection spread or tooth loss.
+</p>
+
+<p>
+Emergency dental services also improve long-term oral health outcomes by addressing problems early.
+</p>
+
+<p>
+Patients receive professional guidance for follow-up care and recovery.
+</p>
+
+<h2>Modern Technology in Emergency Dentistry</h2>
+
+<p>
+Modern emergency dental clinics in Toronto use advanced technology to improve diagnosis and treatment speed.
+</p>
+
+<p>
+Digital X-rays provide accurate imaging with minimal radiation exposure.
+</p>
+
+<p>
+Laser dentistry allows for precise, less invasive treatments with faster healing times.
+</p>
+
+<p>
+Advanced dental tools help reduce treatment time and improve patient comfort during emergencies.
+</p>
+
+<h2>Preventing Dental Emergencies</h2>
+
+<p>
+While not all emergencies can be avoided, preventive care significantly reduces risk.
+</p>
+
+<p>
+Regular dental check-ups help detect issues early before they become severe.
+</p>
+
+<p>
+Good oral hygiene practices such as brushing and flossing reduce the risk of cavities and infections.
+</p>
+
+<p>
+Wearing mouthguards during sports helps protect teeth from injury.
+</p>
+
+<h2>Choosing the Right Emergency Dentist in Toronto</h2>
+
+<p>
+Selecting the right emergency dentist is important for receiving fast and effective care. Patients should look for clinics that offer same-day appointments and experienced professionals.
+</p>
+
+<p>
+A reliable clinic should have modern equipment and a strong reputation for emergency care.
+</p>
+
+<p>
+Accessibility and availability during after-hours are also important factors when choosing a provider.
+</p>
+
+<h2>Cost of Emergency Dental Care</h2>
+
+<p>
+The cost of emergency dental treatment varies depending on the type of procedure required.
+</p>
+
+<p>
+Simple treatments such as pain relief or temporary fillings are generally more affordable.
+</p>
+
+<p>
+More complex procedures like root canals or extractions may cost more.
+</p>
+
+<p>
+However, early treatment often reduces overall costs by preventing more serious complications.
+</p>
+
+<h2>Conclusion</h2>
+
+<p>
+Emergency dental care in Toronto is essential for managing sudden oral health problems and preventing long-term damage. From severe toothaches to dental trauma, quick access to professional treatment ensures pain relief and protection of natural teeth. Understanding when to seek emergency care helps patients maintain better oral health and avoid complications in the future.
+</p>
+             </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tooth"></i>
+                <h3>Dental Implants Toronto</h3>
+                <p>High-quality dental implant solutions to restore your smile and chewing function.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth"></i>
+                <h3>Molar Extraction Cost</h3>
+                <p>Affordable and professional tooth extraction services with minimal discomfort.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-clinic-medical"></i>
+                <h3>Dental Clinic North York</h3>
+                <p>Full-service dental clinic offering comprehensive oral health services.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-search-location"></i>
+                <h3>Denturists Near Me</h3>
+                <p>Expert denture services including repairs, relines, and custom dentures.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-ambulance"></i>
+                <h3>Emergency Dentist</h3>
+                <p>Immediate care for dental emergencies to relieve pain and address urgent issues.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tooth"></i>
+                <h3>Emergency Dentist North York</h3>
+                <p>Same-day emergency dental services available for patients in North York.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">We're here to help with all your dental needs. Contact us today to schedule an appointment.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> (416) 858-5858</p>
+                <p><strong>Email:</strong> info@osmindenture.com</p>
+                <p><strong>Address:</strong> 2550 Victoria Park Ave #108, Toronto, ON M1T 1A1, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+14168585858" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2881.764321936831!2d-79.44190022525858!3d43.75699064571393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b3277b25f36f1%3A0x9331525d7807a552!2sOSMIN%20DENTURE%20CLINIC%20%26%20PREMIER%20DENTAL%20HEALTH%20CENTER!5e0!3m2!1sen!2s!4v1735372948228!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Our Clinic</h3>
+                    <p>Providing exceptional dental care with mobile services available for homebound patients.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p>Dental Implants</p>
+                    <p>Emergency Dentistry</p>
+                    <p>Denture Services</p>
+                    <p>Tooth Extractions</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>(416) 858-5858</p>
+                    <p>info@osmindenture.com</p>
+                    <p>2550 Victoria Park Ave #108</p>
+                    <p>Toronto, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Osmin Denture Clinic & Premier Dental Health Center. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
